@@ -1,0 +1,162 @@
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { 
+  Home, 
+  Building2, 
+  Sparkles, 
+  Construction, 
+  Truck, 
+  Wind,
+  ArrowRight
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const WHATSAPP_LINK = "https://wa.me/255746705500";
+
+const services = [
+  {
+    icon: Home,
+    title: "Home Cleaning",
+    description: "Regular and deep cleaning for residential spaces. We make your home sparkle from top to bottom.",
+    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80",
+  },
+  {
+    icon: Building2,
+    title: "Office Cleaning",
+    description: "Professional cleaning services for commercial spaces. Keep your workplace pristine and healthy.",
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+  },
+  {
+    icon: Sparkles,
+    title: "Deep Cleaning",
+    description: "Thorough sanitization and cleaning for those hard-to-reach areas. Leave no corner untouched.",
+    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
+  },
+  {
+    icon: Construction,
+    title: "Post Construction",
+    description: "Specialized cleanup after renovations or construction. Remove dust and debris professionally.",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+  },
+  {
+    icon: Truck,
+    title: "Move In/Out Cleaning",
+    description: "Complete cleaning when you're moving in or out. Start fresh in your new space.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+  },
+  {
+    icon: Wind,
+    title: "Window & Carpet",
+    description: "Expert window washing and carpet cleaning services. Crystal clear views and fresh floors.",
+    image: "https://images.unsplash.com/photo-1527515545081-5db817172677?w=600&q=80",
+  },
+];
+
+const ServiceCard = ({ service, index }: { service: typeof services[0]; index: number }) => {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 50 }}
+      animate={isInView ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: 0.6, delay: index * 0.1 }}
+      className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/30 transition-all duration-500"
+    >
+      {/* Image */}
+      <div className="relative h-48 overflow-hidden">
+        <motion.img
+          src={service.image}
+          alt={service.title}
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />
+        
+        {/* Icon Badge */}
+        <motion.div
+          whileHover={{ scale: 1.1, rotate: 10 }}
+          className="absolute top-4 right-4 w-14 h-14 rounded-xl bg-primary flex items-center justify-center shadow-lg"
+        >
+          <service.icon className="w-7 h-7 text-primary-foreground" />
+        </motion.div>
+      </div>
+
+      {/* Content */}
+      <div className="p-6">
+        <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+          {service.title}
+        </h3>
+        <p className="text-muted-foreground mb-4 line-clamp-2">{service.description}</p>
+        
+        <Button asChild variant="link" className="p-0 h-auto font-semibold group/btn">
+          <a href={`${WHATSAPP_LINK}?text=${encodeURIComponent(`Hello! I'm interested in your ${service.title} service.`)}`} target="_blank" rel="noopener noreferrer">
+            Book Now
+            <ArrowRight className="w-4 h-4 ml-1 transition-transform group-hover/btn:translate-x-1" />
+          </a>
+        </Button>
+      </div>
+
+      {/* Hover Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-t from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
+    </motion.div>
+  );
+};
+
+export const Services = () => {
+  const headerRef = useRef(null);
+  const isHeaderInView = useInView(headerRef, { once: true });
+
+  return (
+    <section id="services" className="py-20 bg-muted/30 relative overflow-hidden">
+      {/* Background Decoration */}
+      <div className="absolute top-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
+
+      <div className="container mx-auto px-4 relative z-10">
+        {/* Header */}
+        <motion.div
+          ref={headerRef}
+          initial={{ opacity: 0, y: 30 }}
+          animate={isHeaderInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6 }}
+          className="text-center max-w-2xl mx-auto mb-16"
+        >
+          <span className="inline-block px-4 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4">
+            Our Services
+          </span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-display mb-4">
+            Premium Cleaning <span className="text-gradient">Solutions</span>
+          </h2>
+          <p className="text-lg text-muted-foreground">
+            From homes to offices, we deliver spotless results with our comprehensive range of professional cleaning services.
+          </p>
+        </motion.div>
+
+        {/* Services Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {services.map((service, index) => (
+            <ServiceCard key={service.title} service={service} index={index} />
+          ))}
+        </div>
+
+        {/* CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mt-12"
+        >
+          <Button asChild variant="secondary" size="xl">
+            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+              Get Custom Quote
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </a>
+          </Button>
+        </motion.div>
+      </div>
+    </section>
+  );
+};
