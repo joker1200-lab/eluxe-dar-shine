@@ -48,7 +48,7 @@ export const About = () => {
                 className="relative z-10 rounded-2xl overflow-hidden shadow-2xl"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80"
+                  src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80"
                   alt="Professional African cleaning team"
                   className="w-full h-80 object-cover"
                 />
@@ -63,7 +63,7 @@ export const About = () => {
                 className="absolute -bottom-12 -right-4 lg:-right-12 w-64 rounded-2xl overflow-hidden shadow-xl border-4 border-background z-20"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80"
+                  src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?w=400&q=80"
                   alt="Professional cleaner at work"
                   className="w-full h-48 object-cover"
                 />

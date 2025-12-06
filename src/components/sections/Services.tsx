@@ -22,19 +22,19 @@ const services = [
     icon: Crown,
     title: "White-Glove Home Cleaning",
     description: "Experience meticulous, detail-driven cleaning designed for the most discerning homeowners. Our white-glove service ensures every surface, fixture, and furnishing is cared for with precision and respect.",
-    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80",
   },
   {
     icon: Sparkles,
     title: "Premium Deep Cleaning",
     description: "A comprehensive top-to-bottom refresh for homes that deserve the highest level of attention. From hand-polished finishes to disinfected high-touch areas, we elevate your space to a pristine standard.",
-    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
   },
   {
     icon: Home,
     title: "Luxury Move-In/Move-Out Cleaning",
     description: "Transition into your new home with complete peace of mind. We provide luxury-grade cleaning that prepares your space to perfection—ideal for high-end properties, real estate showcases, and relocations.",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
   },
   {
     icon: Building2,
@@ -46,7 +46,7 @@ const services = [
     icon: Construction,
     title: "Post-Construction & Renovation Cleaning",
     description: "We remove dust, residue, and debris with meticulous accuracy, restoring your newly designed space to a showroom-ready finish.",
-    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=600&q=80",
   },
   {
     icon: Hotel,
@@ -58,7 +58,7 @@ const services = [
     icon: Calendar,
     title: "Custom Luxury Maintenance Plans",
     description: "Weekly, bi-weekly, or monthly cleaning tailored to your lifestyle. Our maintenance plans keep your home in immaculate condition year-round.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
   },
   {
     icon: Diamond,
@@ -70,7 +70,7 @@ const services = [
     icon: Briefcase,
     title: "Organizational & Concierge Add-Ons",
     description: "Wardrobe & closet organization, bedding refresh & linen changes, interior fridge, freezer & pantry detailing, laundry care & garment steaming, light staging for events or guests.",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80",
   },
 ];
 
