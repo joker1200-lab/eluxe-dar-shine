@@ -63,7 +63,7 @@ export const About = () => {
                 className="absolute -bottom-12 -right-4 lg:-right-12 w-64 rounded-2xl overflow-hidden shadow-xl border-4 border-background z-20"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?w=400&q=80"
+                  src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80"
                   alt="Professional cleaner at work"
                   className="w-full h-48 object-cover"
                 />

@@ -9,19 +9,19 @@ const WHATSAPP_LINK = "https://wa.me/255746705500";
 
 const heroSlides = [
   {
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=1920&q=80",
-    title: "Professional Cleaning Services",
-    subtitle: "Transform your space with Eluxe Cleaners",
+    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1920&q=80",
+    title: "Luxury Cleaning Services",
+    subtitle: "White-glove care for the most discerning clients",
+  },
+  {
+    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=1920&q=80",
+    title: "Premium Estate Cleaning",
+    subtitle: "Elite mansion & real estate cleaning excellence",
   },
   {
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80",
-    title: "Home & Office Cleaning",
-    subtitle: "Reliable, thorough, and affordable",
-  },
-  {
-    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1920&q=80",
-    title: "Deep Cleaning Experts",
-    subtitle: "We make every corner shine",
+    title: "High-End Property Care",
+    subtitle: "Exclusive cleaning for luxury homes",
   },
 ];
 
@@ -108,7 +108,7 @@ export const Hero = () => {
               className="inline-flex items-center gap-2 bg-secondary/20 backdrop-blur-sm rounded-full px-4 py-2 mb-6"
             >
               <Sparkles className="w-4 h-4 text-secondary" />
-              <span className="text-sm font-medium">Dar es Salaam's Premier Cleaners</span>
+              <span className="text-sm font-medium">Dar es Salaam's Premier Luxury Cleaners</span>
             </motion.div>
 
             <AnimatePresence mode="wait">
@@ -234,12 +234,15 @@ export const Hero = () => {
                   className="w-full h-12 px-3 rounded-lg border border-input bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-ring"
                 >
                   <option value="">Select Service</option>
-                  <option value="Home Cleaning">Home Cleaning</option>
-                  <option value="Office Cleaning">Office Cleaning</option>
-                  <option value="Deep Cleaning">Deep Cleaning</option>
-                  <option value="Post Construction">Post Construction</option>
-                  <option value="Move In/Out">Move In/Out Cleaning</option>
-                  <option value="Window & Carpet">Window & Carpet</option>
+                  <option value="White-Glove Home Cleaning">White-Glove Home Cleaning</option>
+                  <option value="Premium Deep Cleaning">Premium Deep Cleaning</option>
+                  <option value="Luxury Move-In/Move-Out">Luxury Move-In/Move-Out</option>
+                  <option value="Estate & Large Property">Estate & Large Property</option>
+                  <option value="Post-Construction Cleaning">Post-Construction Cleaning</option>
+                  <option value="Elite Airbnb & Rental">Elite Airbnb & Rental Cleaning</option>
+                  <option value="Custom Maintenance Plan">Custom Maintenance Plan</option>
+                  <option value="Specialty Surface Care">Specialty Surface Care</option>
+                  <option value="Concierge Add-Ons">Concierge Add-Ons</option>
                 </select>
                 <Textarea
                   placeholder="Additional Details"
