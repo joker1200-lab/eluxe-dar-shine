@@ -4,42 +4,42 @@ import { Building, Home, Hotel, School, Hospital, Factory } from "lucide-react";
 const projects = [
   {
     icon: Building,
-    company: "Azania Bank HQ",
+    company: "Premium Banking Institution",
     type: "Corporate Office",
     description: "Complete office cleaning and maintenance contract",
     image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
   },
   {
     icon: Hotel,
-    company: "Serena Hotel",
+    company: "5-Star Hotels",
     type: "Hospitality",
     description: "Deep cleaning and sanitization services",
     image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80",
   },
   {
     icon: Home,
-    company: "Peninsula Residences",
+    company: "Luxury Residences",
     type: "Residential Complex",
     description: "Move-in/out and regular cleaning services",
     image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
   },
   {
     icon: School,
-    company: "International School DSM",
+    company: "International Schools",
     type: "Educational Institution",
     description: "Campus-wide cleaning and sanitization",
     image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80",
   },
   {
     icon: Hospital,
-    company: "Aga Khan Hospital",
+    company: "Private Hospitals",
     type: "Healthcare Facility",
     description: "Medical-grade cleaning and disinfection",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
   },
   {
     icon: Factory,
-    company: "Twiga Foods Warehouse",
+    company: "Industrial Warehouses",
     type: "Industrial Facility",
     description: "Post-construction and maintenance cleaning",
     image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
@@ -130,6 +130,8 @@ export const Portfolio = () => {
             <span className="font-semibold">Hospitals</span>
             <span>•</span>
             <span className="font-semibold">Residences</span>
+            <span>•</span>
+            <span className="font-semibold">Warehouses</span>
           </div>
         </motion.div>
       </div>
