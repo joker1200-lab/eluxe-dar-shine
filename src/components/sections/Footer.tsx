@@ -1,24 +1,22 @@
 import { motion } from "framer-motion";
-import { Phone, MapPin, Mail, MessageCircle, Facebook, Instagram, Twitter } from "lucide-react";
+import { Phone, MapPin, MessageCircle, Facebook, Instagram, Twitter } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
 const footerLinks = {
   services: [
-    { name: "Home Cleaning", href: "#services" },
-    { name: "Office Cleaning", href: "#services" },
-    { name: "Deep Cleaning", href: "#services" },
-    { name: "Post Construction", href: "#services" },
-    { name: "Move In/Out", href: "#services" },
-    { name: "Window & Carpet", href: "#services" },
+    { name: "Luxury Home Cleaning", href: "#services" },
+    { name: "Residential Cleaning", href: "#services" },
+    { name: "Hotel & Hospitality", href: "#services" },
+    { name: "Special Cleaning", href: "#services" },
+    { name: "Pool Cleaning", href: "#pool-cleaning" },
   ],
   company: [
     { name: "About Us", href: "#about" },
     { name: "Our Portfolio", href: "#portfolio" },
     { name: "Testimonials", href: "#testimonials" },
-    { name: "Blog", href: "#blog" },
-    { name: "Careers", href: "#contact" },
+    { name: "Training", href: "#training" },
     { name: "Contact", href: "#contact" },
   ],
   support: [
@@ -27,7 +25,6 @@ const footerLinks = {
     { name: "Book Service", href: WHATSAPP_LINK },
     { name: "Shop Products", href: "#shop" },
     { name: "Privacy Policy", href: "#" },
-    { name: "Terms of Service", href: "#" },
   ],
 };
 
