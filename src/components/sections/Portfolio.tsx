@@ -7,7 +7,7 @@ const projects = [
     company: "Premium Banking Institution",
     type: "Corporate Office",
     description: "Complete office cleaning and maintenance contract",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80",
   },
   {
     icon: Hotel,
