@@ -7,12 +7,10 @@ import logo from "@/assets/logo.png";
 const navLinks = [
   { name: "Home", href: "#home" },
   { name: "Services", href: "#services" },
+  { name: "Training", href: "#training" },
+  { name: "Pool Cleaning", href: "#pool-cleaning" },
   { name: "About", href: "#about" },
-  { name: "Portfolio", href: "#portfolio" },
-  { name: "Testimonials", href: "#testimonials" },
-  { name: "Blog", href: "#blog" },
   { name: "Shop", href: "#shop" },
-  { name: "FAQ", href: "#faq" },
   { name: "Contact", href: "#contact" },
 ];
 
