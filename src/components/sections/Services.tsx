@@ -58,7 +58,7 @@ const services = [
     icon: Calendar,
     title: "Custom Luxury Maintenance Plans",
     description: "Weekly, bi-weekly, or monthly cleaning tailored to your lifestyle. Our maintenance plans keep your home in immaculate condition year-round.",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=80",
   },
   {
     icon: Diamond,

@@ -24,7 +24,7 @@ const blogPosts = [
   {
     title: "The Benefits of Green Cleaning Products",
     excerpt: "Discover why eco-friendly cleaning products are better for your family, pets, and the environment.",
-    image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80",
     date: "Nov 25, 2024",
     readTime: "6 min read",
     category: "Sustainability",
@@ -32,7 +32,7 @@ const blogPosts = [
   {
     title: "How Often Should You Deep Clean Your Office?",
     excerpt: "A clean workspace boosts productivity and reduces sick days. Here's the ideal cleaning schedule.",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80",
     date: "Nov 20, 2024",
     readTime: "4 min read",
     category: "Office Cleaning",
@@ -48,7 +48,7 @@ const blogPosts = [
   {
     title: "The Importance of Regular Carpet Cleaning",
     excerpt: "Carpets harbor allergens and bacteria. Learn how regular professional cleaning protects your health.",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=80",
     date: "Nov 10, 2024",
     readTime: "5 min read",
     category: "Deep Cleaning",
