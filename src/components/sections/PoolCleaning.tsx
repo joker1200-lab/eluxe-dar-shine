@@ -92,8 +92,8 @@ export const PoolCleaning = () => {
           className="relative rounded-2xl overflow-hidden mb-16 h-64 md:h-80"
         >
           <img
-            src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=1200&q=80"
-            alt="Crystal clear pool"
+            src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=1200&q=80"
+            alt="Professional pool cleaning service"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent flex items-center">

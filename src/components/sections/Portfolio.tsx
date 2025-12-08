@@ -7,7 +7,7 @@ const projects = [
     company: "Premium Banking Institution",
     type: "Corporate Office",
     description: "Complete office cleaning and maintenance contract",
-    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1541354329998-f4d9a9f9297f?w=600&q=80",
   },
   {
     icon: Hotel,
@@ -42,7 +42,7 @@ const projects = [
     company: "Industrial Warehouses",
     type: "Industrial Facility",
     description: "Post-construction and maintenance cleaning",
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
   },
 ];
 
