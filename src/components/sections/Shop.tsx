@@ -1,142 +1,75 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ShoppingCart, Star, MessageCircle, Package, Leaf, Wrench, Briefcase } from "lucide-react";
+import { ShoppingCart, Star, MessageCircle, Package, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
 const categories = [
   { id: "All", label: "All Products", icon: Package },
-  { id: "Professional", label: "Professional-Grade", icon: Star },
-  { id: "Eco-Friendly", label: "Eco-Friendly", icon: Leaf },
-  { id: "Specialized", label: "Specialized Tools", icon: Wrench },
-  { id: "Bundles", label: "Business Bundles", icon: Briefcase },
+  { id: "Machines", label: "Kärcher Machines", icon: Star },
+  { id: "Bundles", label: "Cleaning Packages", icon: Briefcase },
 ];
 
 const products = [
-  // Professional-Grade
+  // Kärcher Machines
   {
-    name: "Industrial Floor Scrubber",
-    price: "TZS 850,000",
-    category: "Professional",
-    image: "https://images.unsplash.com/photo-1527515545081-5db817172677?w=400&q=80",
-    rating: 4.9,
-    reviews: 67,
-    description: "Commercial-grade floor scrubbing machine for large spaces",
+    name: "Floor Scrubber Kärcher",
+    price: "TZS 5,200,000",
+    category: "Machines",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
+    rating: 5.0,
+    reviews: 45,
+    description: "Luxury Kärcher floor scrubber for professional deep cleaning of large surfaces",
+    badge: "Premium"
+  },
+  {
+    name: "Spray Extractor Puzzi 10/1",
+    price: "TZS 5,000,000",
+    category: "Machines",
+    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=400&q=80",
+    rating: 5.0,
+    reviews: 38,
+    description: "Kärcher Puzzi 10/1 spray extraction cleaner for carpets and upholstery",
     badge: "Best Seller"
   },
   {
-    name: "Professional Vacuum Cleaner",
-    price: "TZS 450,000",
-    category: "Professional",
+    name: "Vacuum Cleaner NT 30/1 (30L)",
+    price: "TZS 1,200,000",
+    category: "Machines",
     image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=400&q=80",
-    rating: 4.8,
-    reviews: 89,
-    description: "Heavy-duty vacuum with HEPA filtration system",
-    badge: null
-  },
-  {
-    name: "Steam Cleaning System",
-    price: "TZS 680,000",
-    category: "Professional",
-    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=400&q=80",
     rating: 4.9,
-    reviews: 45,
-    description: "Multi-surface steam cleaner for deep sanitization",
-    badge: "New"
-  },
-  // Eco-Friendly
-  {
-    name: "Organic All-Purpose Cleaner",
-    price: "TZS 18,000",
-    category: "Eco-Friendly",
-    image: "https://images.unsplash.com/photo-1624372644702-64378bdebe8d?w=400&q=80",
-    rating: 4.7,
-    reviews: 156,
-    description: "Plant-based, biodegradable multi-surface cleaner (1L)",
-    badge: "Eco"
-  },
-  {
-    name: "Natural Disinfectant Spray",
-    price: "TZS 22,000",
-    category: "Eco-Friendly",
-    image: "https://images.unsplash.com/photo-1610557892470-55d9e80c0eb2?w=400&q=80",
-    rating: 4.8,
-    reviews: 98,
-    description: "Essential oil-based disinfectant, safe for families",
-    badge: null
-  },
-  {
-    name: "Bamboo Cleaning Brush Set",
-    price: "TZS 35,000",
-    category: "Eco-Friendly",
-    image: "https://images.unsplash.com/photo-1607013407627-6ee814329547?w=400&q=80",
-    rating: 4.6,
     reviews: 72,
-    description: "Sustainable bamboo brushes for all surfaces (5-piece)",
-    badge: null
-  },
-  // Specialized Tools
-  {
-    name: "High-Reach Window Kit",
-    price: "TZS 125,000",
-    category: "Specialized",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80",
-    rating: 4.8,
-    reviews: 34,
-    description: "Telescopic pole system for high windows and glass",
-    badge: null
-  },
-  {
-    name: "Grout Restoration System",
-    price: "TZS 85,000",
-    category: "Specialized",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&q=80",
-    rating: 4.7,
-    reviews: 28,
-    description: "Complete tile and grout deep cleaning kit",
-    badge: null
-  },
-  {
-    name: "Upholstery Cleaning Machine",
-    price: "TZS 420,000",
-    category: "Specialized",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
-    rating: 4.9,
-    reviews: 41,
-    description: "Professional fabric and upholstery extractor",
+    description: "Kärcher NT 30/1 wet and dry vacuum cleaner with 30 litre capacity",
     badge: "Popular"
   },
-  // Business Bundles
   {
-    name: "Starter Business Kit",
-    price: "TZS 1,200,000",
+    name: "Steam Cleaner SG 4/4",
+    price: "TZS 5,000,000",
+    category: "Machines",
+    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80",
+    rating: 5.0,
+    reviews: 29,
+    description: "Kärcher SG 4/4 professional steam cleaner for deep sanitization",
+    badge: "Premium"
+  },
+  // Cleaning Packages
+  {
+    name: "Luxury Cleaning Care Full Package",
+    price: "TZS 1,000,000",
     category: "Bundles",
     image: "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400&q=80",
     rating: 5.0,
-    reviews: 23,
-    description: "Everything you need to start a cleaning business",
-    badge: "Bundle"
-  },
-  {
-    name: "Hotel Housekeeping Set",
-    price: "TZS 2,500,000",
-    category: "Bundles",
-    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&q=80",
-    rating: 4.9,
-    reviews: 15,
-    description: "Complete equipment package for hotel operations",
-    badge: "Bundle"
-  },
-  {
-    name: "Residential Pro Package",
-    price: "TZS 950,000",
-    category: "Bundles",
-    image: "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=400&q=80",
-    rating: 4.8,
-    reviews: 31,
-    description: "Professional-grade tools for residential cleaning",
-    badge: "Value"
+    reviews: 56,
+    description: "Complete UK products cleaning solution with detergents, tools & hygiene products",
+    badge: "Bundle",
+    details: [
+      "🧴 Detergents: Toilet cleaner, Multi-purpose detergent, Floor cleaner, Bathroom cleaner, Kitchen degreaser, Glass cleaner, Dishwashing liquid, Hand wash soap",
+      "🧼 Fresheners: Air freshener spray, Air freshener gel, Toilet deodorizer, Scented room freshener",
+      "🧻 Disposables: Toilet paper, Paper towels, Cleaning wipes, Waste bin liners",
+      "🧹 Tools: Scrubbing brush, Toilet brush, Mop + bucket, Floor wiper, Microfiber cloths, Sponge set, Dustpan + brush, Window squeegee, Cleaning gloves, Luxe buckets",
+      "🛋 Sitting Room: Surface cleaner, Fabric freshener, Dust remover spray, Electronics-safe cloth"
+    ]
   },
 ];
 
@@ -155,10 +88,8 @@ export const Shop = () => {
   const getBadgeColor = (badge: string | null) => {
     switch (badge) {
       case "Best Seller": return "bg-secondary text-secondary-foreground";
-      case "New": return "bg-primary text-primary-foreground";
-      case "Eco": return "bg-green-500 text-white";
+      case "Premium": return "bg-primary text-primary-foreground";
       case "Bundle": return "bg-purple-500 text-white";
-      case "Value": return "bg-orange-500 text-white";
       case "Popular": return "bg-blue-500 text-white";
       default: return "";
     }
