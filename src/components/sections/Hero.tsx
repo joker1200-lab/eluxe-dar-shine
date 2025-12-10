@@ -9,17 +9,17 @@ const WHATSAPP_LINK = "https://wa.me/255746705500";
 
 const heroSlides = [
   {
-    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1920&q=80",
+    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=1920&q=80",
     title: "Luxury Cleaning Services",
     subtitle: "White-glove care for the most discerning clients",
   },
   {
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=1920&q=80",
+    image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&q=80",
     title: "Premium Estate Cleaning",
     subtitle: "Elite mansion & real estate cleaning excellence",
   },
   {
-    image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=1920&q=80",
+    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=1920&q=80",
     title: "High-End Property Care",
     subtitle: "Exclusive cleaning for luxury homes",
   },
