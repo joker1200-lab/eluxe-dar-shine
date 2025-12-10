@@ -17,28 +17,28 @@ const services = [
     icon: Crown,
     title: "Luxury Home Cleaning",
     description: "Premium cleaning designed for high-end homes, mansions, villas, and Airbnbs focusing on care, detail, and protection of delicate materials and surfaces.",
-    image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80",
     features: ["Mansion & Villa Care", "Delicate Material Protection", "White-Glove Service", "Airbnb Ready"]
   },
   {
     icon: Home,
     title: "Residential & Apartment Cleaning",
     description: "Reliable, thorough cleaning for everyday living spaces—perfect for busy households and individuals who value a clean home.",
-    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
     features: ["Regular Maintenance", "Flexible Scheduling", "Family-Friendly Products", "Apartment Specialists"]
   },
   {
     icon: Building2,
     title: "Hotel & Hospitality Cleaning",
     description: "Professional cleaning support for boutique hotels, Airbnb hosts, and hospitality businesses who want to maintain an exceptional guest experience.",
-    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1600880292089-7f7d5a1efc38?w=600&q=80",
     features: ["Hotel Standards", "Guest-Ready Turnovers", "Linen Management", "24/7 Availability"]
   },
   {
     icon: Sparkles,
     title: "Special Cleaning Services",
     description: "Deep cleaning, move-in/move-out cleaning, post-renovation cleaning, eco-friendly cleaning, and high-touch surface sanitation for specific needs.",
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80",
     features: ["Deep Cleaning", "Move-In/Move-Out", "Post-Renovation", "Eco-Friendly Options"]
   },
 ];

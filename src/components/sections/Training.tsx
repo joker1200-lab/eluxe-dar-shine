@@ -74,7 +74,7 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1591085686350-798c0f9faa7f?w=800&q=80"
+                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
                 alt="Black African cleaning agents at work site"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -122,8 +122,8 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80"
-                alt="Cleaning agents attending training course"
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"
+                alt="Black African cleaning agents attending training course"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
