@@ -12,6 +12,12 @@ const contactInfo = [
     link: "tel:+255746705500",
   },
   {
+    icon: Mail,
+    title: "Email",
+    value: "info@eluxecleaners.co.tz",
+    link: "mailto:info@eluxecleaners.co.tz",
+  },
+  {
     icon: MessageCircle,
     title: "WhatsApp",
     value: "+255 746 705 500",
