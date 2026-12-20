@@ -8,7 +8,8 @@ const blogPosts = [
   {
     title: "10 Tips for Keeping Your Home Clean Between Professional Visits",
     excerpt: "Maintain that fresh, clean feeling longer with these simple daily habits and quick cleaning routines.",
-    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80",
+    image: "https://images.pexels.com/photos/6197046/pexels-photo-6197046.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black woman wiping a table with a cleaning cloth and protective gloves",
     date: "Dec 1, 2024",
     readTime: "5 min read",
     category: "Home Tips",
@@ -16,7 +17,8 @@ const blogPosts = [
   {
     title: "Why Post-Construction Cleaning Matters for Your Health",
     excerpt: "Construction dust contains harmful particles. Learn why professional cleaning after renovation is essential.",
-    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80",
+    image: "https://images.pexels.com/photos/6196695/pexels-photo-6196695.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black cleaning professional scrubbing an interior wall with a brush and bucket",
     date: "Nov 28, 2024",
     readTime: "4 min read",
     category: "Health & Safety",
@@ -24,7 +26,8 @@ const blogPosts = [
   {
     title: "The Benefits of Green Cleaning Products",
     excerpt: "Discover why eco-friendly cleaning products are better for your family, pets, and the environment.",
-    image: "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=600&q=80",
+    image: "https://images.pexels.com/photos/7641010/pexels-photo-7641010.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black woman applying cleaning spray to a window",
     date: "Nov 25, 2024",
     readTime: "6 min read",
     category: "Sustainability",
@@ -32,7 +35,8 @@ const blogPosts = [
   {
     title: "How Often Should You Deep Clean Your Office?",
     excerpt: "A clean workspace boosts productivity and reduces sick days. Here's the ideal cleaning schedule.",
-    image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80",
+    image: "https://images.pexels.com/photos/6200808/pexels-photo-6200808.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black professional cleaner in overalls wiping a large glass window",
     date: "Nov 20, 2024",
     readTime: "4 min read",
     category: "Office Cleaning",
@@ -40,7 +44,8 @@ const blogPosts = [
   {
     title: "Preparing Your Home for Professional Cleaning Services",
     excerpt: "Make the most of your cleaning appointment with these simple preparation tips.",
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
+    image: "https://images.pexels.com/photos/6196582/pexels-photo-6196582.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black woman mopping the floor of a bright living room",
     date: "Nov 15, 2024",
     readTime: "3 min read",
     category: "Home Tips",
@@ -48,7 +53,8 @@ const blogPosts = [
   {
     title: "The Importance of Regular Carpet Cleaning",
     excerpt: "Carpets harbor allergens and bacteria. Learn how regular professional cleaning protects your health.",
-    image: "https://images.unsplash.com/photo-1600880292089-7f7d5a1efc38?w=600&q=80",
+    image: "https://images.pexels.com/photos/7641548/pexels-photo-7641548.jpeg?auto=compress&cs=tinysrgb&w=900",
+    imageAlt: "Black man vacuuming a white bedroom rug",
     date: "Nov 10, 2024",
     readTime: "5 min read",
     category: "Deep Cleaning",
@@ -96,7 +102,7 @@ export const Blog = () => {
               <div className="relative h-48 overflow-hidden">
                 <img
                   src={post.image}
-                  alt={post.title}
+                  alt={post.imageAlt}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute top-4 left-4">

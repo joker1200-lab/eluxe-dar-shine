@@ -2,6 +2,10 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ShoppingCart, Star, MessageCircle, Package, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import bdsPhoto from "@/assets/karcher-bds-43-150-c.asset.json";
+import puzziPhoto from "@/assets/karcher-puzzi-10-1.asset.json";
+import ntPhoto from "@/assets/karcher-nt-27-1.asset.json";
+import sgPhoto from "@/assets/karcher-sg-4-4.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -14,40 +18,40 @@ const categories = [
 const products = [
   // Kärcher Machines
   {
-    name: "Floor Scrubber Kärcher",
+    name: "Kärcher BDS 43/150 C",
     price: "TZS 5,200,000",
     category: "Machines",
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=400&q=80",
+    image: bdsPhoto.url,
     rating: 5.0,
     reviews: 45,
-    description: "Luxury Kärcher floor scrubber for professional deep cleaning of large surfaces",
+    description: "Kärcher BDS 43/150 C single-disc machine for professional floor cleaning",
     badge: "Premium"
   },
   {
-    name: "Spray Extractor Puzzi 10/1",
+    name: "Kärcher Puzzi 10/1",
     price: "TZS 5,000,000",
     category: "Machines",
-    image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=400&q=80",
+    image: puzziPhoto.url,
     rating: 5.0,
     reviews: 38,
     description: "Kärcher Puzzi 10/1 spray extraction cleaner for carpets and upholstery",
     badge: "Best Seller"
   },
   {
-    name: "Vacuum Cleaner NT 30/1 (30L)",
+    name: "Kärcher NT 27/1",
     price: "TZS 1,200,000",
     category: "Machines",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
+    image: ntPhoto.url,
     rating: 4.9,
     reviews: 72,
-    description: "Kärcher NT 30/1 wet and dry vacuum cleaner with 30 litre capacity",
+    description: "Kärcher NT 27/1 wet and dry vacuum cleaner",
     badge: "Popular"
   },
   {
-    name: "Steam Cleaner SG 4/4",
+    name: "Kärcher SG 4/4",
     price: "TZS 5,000,000",
     category: "Machines",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80",
+    image: sgPhoto.url,
     rating: 5.0,
     reviews: 29,
     description: "Kärcher SG 4/4 professional steam cleaner for deep sanitization",
@@ -162,7 +166,7 @@ export const Shop = () => {
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    className={`w-full h-full transition-transform duration-500 group-hover:scale-110 ${product.category === "Machines" ? "object-contain bg-white p-2" : "object-cover"}`}
                   />
                   {product.badge && (
                     <div className="absolute top-3 left-3">
