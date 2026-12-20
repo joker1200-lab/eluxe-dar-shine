@@ -9,6 +9,10 @@ import {
   ArrowRight
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import surfaceCleaning from "@/assets/surface-cleaning.jpg.asset.json";
+import floorMopping from "@/assets/floor-mopping.jpg.asset.json";
+import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
+import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -17,28 +21,32 @@ const services = [
     icon: Crown,
     title: "Luxury Home Cleaning",
     description: "Premium cleaning designed for high-end homes, mansions, villas, and Airbnbs focusing on care, detail, and protection of delicate materials and surfaces.",
-    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80",
+    image: surfaceCleaning.url,
+    imageAlt: "Black woman wiping a living-room table with protective gloves",
     features: ["Mansion & Villa Care", "Delicate Material Protection", "White-Glove Service", "Airbnb Ready"]
   },
   {
     icon: Home,
     title: "Residential & Apartment Cleaning",
     description: "Reliable, thorough cleaning for everyday living spaces—perfect for busy households and individuals who value a clean home.",
-    image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80",
+    image: floorMopping.url,
+    imageAlt: "Black woman mopping the floor of a modern home",
     features: ["Regular Maintenance", "Flexible Scheduling", "Family-Friendly Products", "Apartment Specialists"]
   },
   {
     icon: Building2,
     title: "Hotel & Hospitality Cleaning",
     description: "Professional cleaning support for boutique hotels, Airbnb hosts, and hospitality businesses who want to maintain an exceptional guest experience.",
-    image: "https://images.unsplash.com/photo-1600880292089-7f7d5a1efc38?w=600&q=80",
+    image: cleanerWithSupplies.url,
+    imageAlt: "Black man preparing a spray bottle and sponge for bedroom cleaning",
     features: ["Hotel Standards", "Guest-Ready Turnovers", "Linen Management", "24/7 Availability"]
   },
   {
     icon: Sparkles,
     title: "Special Cleaning Services",
     description: "Deep cleaning, move-in/move-out cleaning, post-renovation cleaning, eco-friendly cleaning, and high-touch surface sanitation for specific needs.",
-    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80",
+    image: glassCleaning.url,
+    imageAlt: "Black woman in cleaning overalls wiping a glass door",
     features: ["Deep Cleaning", "Move-In/Move-Out", "Post-Renovation", "Eco-Friendly Options"]
   },
 ];
@@ -59,7 +67,7 @@ const ServiceCard = ({ service, index }: { service: typeof services[0]; index: n
       <div className="relative h-56 overflow-hidden">
         <motion.img
           src={service.image}
-          alt={service.title}
+          alt={service.imageAlt}
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />

@@ -11,6 +11,8 @@ import {
   Building2
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
+import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -74,8 +76,8 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
-                alt="Black African cleaning agents at work site"
+                src={cleanerWithSupplies.url}
+                alt="Black man preparing cleaning supplies at an indoor work site"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
@@ -122,8 +124,8 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"
-                alt="Black African cleaning agents attending training course"
+                src={glassCleaning.url}
+                alt="Black woman demonstrating glass-cleaning technique in protective gloves"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />

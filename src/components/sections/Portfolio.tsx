@@ -1,5 +1,11 @@
 import { motion } from "framer-motion";
 import { Building, Home, Hotel, School, Hospital, Factory } from "lucide-react";
+import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
+import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
+import floorMopping from "@/assets/floor-mopping.jpg.asset.json";
+import surfaceCleaning from "@/assets/surface-cleaning.jpg.asset.json";
+import windowCleaning from "@/assets/window-cleaning.jpg.asset.json";
+import wallDeepCleaning from "@/assets/wall-deep-cleaning.jpg.asset.json";
 
 const projects = [
   {
@@ -7,42 +13,48 @@ const projects = [
     company: "Premium Banking Institution",
     type: "Corporate Office",
     description: "Complete office cleaning and maintenance contract",
-    image: "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=600&q=80",
+    image: glassCleaning.url,
+    imageAlt: "Stock photo of a Black cleaner wiping an indoor glass door",
   },
   {
     icon: Hotel,
     company: "5-Star Hotels",
     type: "Hospitality",
     description: "Deep cleaning and sanitization services",
-    image: "https://images.unsplash.com/photo-1600880292089-7f7d5a1efc38?w=600&q=80",
+    image: cleanerWithSupplies.url,
+    imageAlt: "Stock photo of a Black cleaner preparing bedroom-cleaning supplies",
   },
   {
     icon: Home,
     company: "Luxury Residences",
     type: "Residential Complex",
     description: "Move-in/out and regular cleaning services",
-    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80",
+    image: floorMopping.url,
+    imageAlt: "Stock photo of a Black cleaner mopping a residential floor",
   },
   {
     icon: School,
     company: "International Schools",
     type: "Educational Institution",
     description: "Campus-wide cleaning and sanitization",
-    image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80",
+    image: surfaceCleaning.url,
+    imageAlt: "Stock photo of a Black cleaner wiping a table with protective gloves",
   },
   {
     icon: Hospital,
     company: "Private Hospitals",
     type: "Healthcare Facility",
     description: "Medical-grade cleaning and disinfection",
-    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
+    image: windowCleaning.url,
+    imageAlt: "Stock photo of a Black cleaner spraying and cleaning a window",
   },
   {
     icon: Factory,
     company: "Industrial Warehouses",
     type: "Industrial Facility",
     description: "Post-construction and maintenance cleaning",
-    image: "https://images.unsplash.com/photo-1565610222536-ef125c59da2e?w=600&q=80",
+    image: wallDeepCleaning.url,
+    imageAlt: "Stock photo of a Black cleaner scrubbing an interior wall",
   },
 ];
 
@@ -84,7 +96,7 @@ export const Portfolio = () => {
               <div className="relative h-52 overflow-hidden">
                 <img
                   src={project.image}
-                  alt={project.company}
+                  alt={project.imageAlt}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent" />
