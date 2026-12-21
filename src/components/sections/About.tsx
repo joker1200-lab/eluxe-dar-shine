@@ -3,6 +3,8 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Award, Users, Clock, Shield, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cleaningKit from "@/assets/cleaning-material-kit.jpg.asset.json";
+import cleaningProducts from "@/assets/cleaning-material-products.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -48,8 +50,8 @@ export const About = () => {
                 className="relative z-10 rounded-2xl overflow-hidden"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80"
-                  alt="Black African professional cleaning team"
+                  src={cleaningKit.url}
+                  alt="Cleaning materials in a carry tray with bottles, brushes and a sponge"
                   className="w-full h-80 object-cover"
                 />
               </motion.div>
@@ -63,9 +65,9 @@ export const About = () => {
                 className="absolute -bottom-12 -right-4 lg:-right-12 w-64 rounded-2xl overflow-hidden border-4 border-background z-20"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80"
-                  alt="Black African cleaner at work"
-                  className="w-full h-48 object-cover"
+                  src={cleaningProducts.url}
+                  alt="Multipurpose cleaning bottles and a scrubbing brush on a shelf"
+                  className="w-full h-48 object-cover object-bottom"
                 />
               </motion.div>
 
