@@ -1,4 +1,4 @@
 # Current tasks
-- Done: Selected real free Pexels cleaning photos featuring Black people.
-- Done: Replaced all 12 image placements across Services, Consultation & Training, and Portfolio.
-- Done: Verified all 12 replacement images load in the preview and all three sections fit on mobile.
+- Done: Replaced Services, Consultation & Training, Portfolio, and opening slideshow photos with uploaded images.
+- Done: Removed image shadows and full-photo gradient overlays throughout the website.
+- Done: Verified all replacement photos load, slideshow controls switch images, image cards have no shadows, and sections fit on mobile.

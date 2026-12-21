@@ -9,10 +9,10 @@ import {
   ArrowRight
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import surfaceCleaning from "@/assets/surface-cleaning.jpg.asset.json";
-import floorMopping from "@/assets/floor-mopping.jpg.asset.json";
-import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
-import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
+import homeCleaning from "@/assets/luxury-home-cleaning.jpg.asset.json";
+import receptionCleaning from "@/assets/reception-cleaning.jpg.asset.json";
+import officeCleaning from "@/assets/office-vacuum-cleaning.jpg.asset.json";
+import floorCleaning from "@/assets/commercial-floor-cleaning.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -21,32 +21,32 @@ const services = [
     icon: Crown,
     title: "Luxury Home Cleaning",
     description: "Premium cleaning designed for high-end homes, mansions, villas, and Airbnbs focusing on care, detail, and protection of delicate materials and surfaces.",
-    image: surfaceCleaning.url,
-    imageAlt: "Black woman wiping a living-room table with protective gloves",
+    image: homeCleaning.url,
+    imageAlt: "Cleaning team wiping a table and vacuuming a luxury living room",
     features: ["Mansion & Villa Care", "Delicate Material Protection", "White-Glove Service", "Airbnb Ready"]
   },
   {
     icon: Home,
     title: "Residential & Apartment Cleaning",
     description: "Reliable, thorough cleaning for everyday living spaces—perfect for busy households and individuals who value a clean home.",
-    image: floorMopping.url,
-    imageAlt: "Black woman mopping the floor of a modern home",
+    image: officeCleaning.url,
+    imageAlt: "Cleaning professionals vacuuming and wiping office surfaces",
     features: ["Regular Maintenance", "Flexible Scheduling", "Family-Friendly Products", "Apartment Specialists"]
   },
   {
     icon: Building2,
     title: "Hotel & Hospitality Cleaning",
     description: "Professional cleaning support for boutique hotels, Airbnb hosts, and hospitality businesses who want to maintain an exceptional guest experience.",
-    image: cleanerWithSupplies.url,
-    imageAlt: "Black man preparing a spray bottle and sponge for bedroom cleaning",
+    image: receptionCleaning.url,
+    imageAlt: "Cleaning team caring for a reception area",
     features: ["Hotel Standards", "Guest-Ready Turnovers", "Linen Management", "24/7 Availability"]
   },
   {
     icon: Sparkles,
     title: "Special Cleaning Services",
     description: "Deep cleaning, move-in/move-out cleaning, post-renovation cleaning, eco-friendly cleaning, and high-touch surface sanitation for specific needs.",
-    image: glassCleaning.url,
-    imageAlt: "Black woman in cleaning overalls wiping a glass door",
+    image: floorCleaning.url,
+    imageAlt: "Cleaning professional using a floor machine in a commercial space",
     features: ["Deep Cleaning", "Move-In/Move-Out", "Post-Renovation", "Eco-Friendly Options"]
   },
 ];
@@ -70,12 +70,11 @@ const ServiceCard = ({ service, index }: { service: typeof services[0]; index: n
           alt={service.imageAlt}
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />
         
         {/* Icon Badge */}
         <motion.div
           whileHover={{ scale: 1.1, rotate: 10 }}
-          className="absolute top-4 right-4 w-14 h-14 rounded-xl bg-primary flex items-center justify-center shadow-lg"
+          className="absolute top-4 right-4 w-14 h-14 rounded-xl bg-primary flex items-center justify-center"
         >
           <service.icon className="w-7 h-7 text-primary-foreground" />
         </motion.div>
@@ -105,8 +104,6 @@ const ServiceCard = ({ service, index }: { service: typeof services[0]; index: n
         </Button>
       </div>
 
-      {/* Hover Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-t from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
     </motion.div>
   );
 };

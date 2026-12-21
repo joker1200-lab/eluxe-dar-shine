@@ -45,7 +45,7 @@ export const About = () => {
               {/* Main Image */}
               <motion.div
                 whileHover={{ scale: 1.02 }}
-                className="relative z-10 rounded-2xl overflow-hidden shadow-2xl"
+                className="relative z-10 rounded-2xl overflow-hidden"
               >
                 <img
                   src="https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=600&q=80"
@@ -60,7 +60,7 @@ export const About = () => {
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: 0.3, duration: 0.6 }}
                 whileHover={{ scale: 1.02 }}
-                className="absolute -bottom-12 -right-4 lg:-right-12 w-64 rounded-2xl overflow-hidden shadow-xl border-4 border-background z-20"
+                className="absolute -bottom-12 -right-4 lg:-right-12 w-64 rounded-2xl overflow-hidden border-4 border-background z-20"
               >
                 <img
                   src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80"

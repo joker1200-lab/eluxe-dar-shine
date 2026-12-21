@@ -11,8 +11,8 @@ import {
   Building2
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
-import cleaningTeam from "@/assets/cleaning-team-at-work.jpg.asset.json";
+import consultationTeam from "@/assets/consultation-team.jpg.asset.json";
+import trainingTeam from "@/assets/training-team.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -76,16 +76,15 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src={cleanerWithSupplies.url}
-                alt="Black man preparing cleaning supplies at an indoor work site"
+                src={consultationTeam.url}
+                alt="Cleaning team with professional cleaning equipment at a work site"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
               <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-secondary flex items-center justify-center">
                 <BookOpen className="w-6 h-6 text-secondary-foreground" />
               </div>
             </div>
-            <div className="bg-card border border-border rounded-b-2xl p-6 -mt-8 relative z-10">
+            <div className="bg-card border border-border rounded-b-2xl p-6 relative z-10">
               <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
                 <span>Cleaning Consultation</span>
               </h3>
@@ -124,16 +123,15 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src={cleaningTeam.url}
-                alt="Black cleaning team practicing floor and wall cleaning with professional equipment"
+                src={trainingTeam.url}
+                alt="Cleaning team gathered with mops, supplies and professional equipment"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
               <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-primary flex items-center justify-center">
                 <Award className="w-6 h-6 text-primary-foreground" />
               </div>
             </div>
-            <div className="bg-card border border-border rounded-b-2xl p-6 -mt-8 relative z-10">
+            <div className="bg-card border border-border rounded-b-2xl p-6 relative z-10">
               <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
                 <span>Professional Cleaning Training</span>
               </h3>

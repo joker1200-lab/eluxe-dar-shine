@@ -5,21 +5,25 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
+import receptionCleaning from "@/assets/reception-cleaning.jpg.asset.json";
+import homeCleaning from "@/assets/luxury-home-cleaning.jpg.asset.json";
+import officeTeam from "@/assets/office-team-cleaning.jpg.asset.json";
+
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
 const heroSlides = [
   {
-    image: "https://images.unsplash.com/photo-1596015472926-da82f2f6e95d?w=1920&q=80",
+    image: homeCleaning.url,
     title: "Luxury Cleaning Services",
     subtitle: "White-glove care for the most discerning clients",
   },
   {
-    image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&q=80",
+    image: receptionCleaning.url,
     title: "Premium Estate Cleaning",
     subtitle: "Elite mansion & real estate cleaning excellence",
   },
   {
-    image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=1920&q=80",
+    image: officeTeam.url,
     title: "High-End Property Care",
     subtitle: "Exclusive cleaning for luxury homes",
   },
@@ -58,7 +62,7 @@ export const Hero = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center overflow-hidden bg-primary">
       {/* Background Slider */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -70,10 +74,10 @@ export const Hero = () => {
           className="absolute inset-0"
         >
           <div
+            data-testid="hero-background"
             className="absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: `url(${heroSlides[currentSlide].image})` }}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-primary/60" />
         </motion.div>
       </AnimatePresence>
 
@@ -99,7 +103,7 @@ export const Hero = () => {
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-primary-foreground"
+            className="text-primary-foreground bg-primary/95 rounded-2xl p-6 md:p-8"
           >
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -174,6 +178,7 @@ export const Hero = () => {
             {/* Slider Controls */}
             <div className="flex items-center gap-4 mt-10">
               <button
+                aria-label="Previous slide"
                 onClick={prevSlide}
                 className="p-2 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors"
               >
@@ -183,6 +188,7 @@ export const Hero = () => {
                 {heroSlides.map((_, index) => (
                   <button
                     key={index}
+                    aria-label={`Go to slide ${index + 1}`}
                     onClick={() => setCurrentSlide(index)}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       index === currentSlide ? "w-8 bg-secondary" : "w-2 bg-primary-foreground/30"
@@ -191,6 +197,7 @@ export const Hero = () => {
                 ))}
               </div>
               <button
+                aria-label="Next slide"
                 onClick={nextSlide}
                 className="p-2 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors"
               >

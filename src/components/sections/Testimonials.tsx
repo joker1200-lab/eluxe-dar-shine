@@ -126,7 +126,7 @@ export const Testimonials = () => {
                   transition={{ delay: index * 0.1 }}
                   className="flex-shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]"
                 >
-                  <div className="bg-card rounded-2xl p-6 h-full border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300 relative">
+                  <div className="bg-card rounded-2xl p-6 h-full border border-border hover:border-primary/30 transition-all duration-300 relative">
                     {/* Quote Icon */}
                     <Quote className="absolute top-4 right-4 w-10 h-10 text-primary/10" />
 

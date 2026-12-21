@@ -89,19 +89,19 @@ export const PoolCleaning = () => {
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className="relative rounded-2xl overflow-hidden mb-16 h-64 md:h-80"
+          className="rounded-2xl overflow-hidden mb-16 border border-border bg-card"
         >
           <img
             src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=1200&q=80"
             alt="Black African professionals cleaning a pool"
-            className="w-full h-full object-cover"
+            className="w-full h-64 md:h-80 object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent flex items-center">
+          <div className="flex items-center">
             <div className="p-8 md:p-12 max-w-xl">
-              <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+              <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
                 Crystal Clear Pools, Year Round
               </h3>
-              <p className="text-white/90 mb-6">
+              <p className="text-muted-foreground mb-6">
                 Professional pool maintenance for homes and commercial properties across Dar es Salaam.
               </p>
               <Button asChild variant="secondary" size="lg">

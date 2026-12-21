@@ -1,11 +1,11 @@
 import { motion } from "framer-motion";
 import { Building, Home, Hotel, School, Hospital, Factory } from "lucide-react";
-import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
-import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
-import floorMopping from "@/assets/floor-mopping.jpg.asset.json";
-import surfaceCleaning from "@/assets/surface-cleaning.jpg.asset.json";
-import windowCleaning from "@/assets/window-cleaning.jpg.asset.json";
-import wallDeepCleaning from "@/assets/wall-deep-cleaning.jpg.asset.json";
+import receptionCleaning from "@/assets/reception-cleaning.jpg.asset.json";
+import homeCleaning from "@/assets/luxury-home-cleaning.jpg.asset.json";
+import officeCleaning from "@/assets/office-vacuum-cleaning.jpg.asset.json";
+import officeTeam from "@/assets/office-team-cleaning.jpg.asset.json";
+import commercialCleaning from "@/assets/commercial-floor-cleaning.jpg.asset.json";
+import industrialCleaning from "@/assets/industrial-floor-cleaning.jpg.asset.json";
 
 const projects = [
   {
@@ -13,48 +13,48 @@ const projects = [
     company: "Premium Banking Institution",
     type: "Corporate Office",
     description: "Complete office cleaning and maintenance contract",
-    image: glassCleaning.url,
-    imageAlt: "Stock photo of a Black cleaner wiping an indoor glass door",
+    image: receptionCleaning.url,
+    imageAlt: "Cleaning team vacuuming and wiping a reception area",
   },
   {
     icon: Hotel,
     company: "5-Star Hotels",
     type: "Hospitality",
     description: "Deep cleaning and sanitization services",
-    image: cleanerWithSupplies.url,
-    imageAlt: "Stock photo of a Black cleaner preparing bedroom-cleaning supplies",
+    image: homeCleaning.url,
+    imageAlt: "Cleaning professionals caring for a luxury living room",
   },
   {
     icon: Home,
     company: "Luxury Residences",
     type: "Residential Complex",
     description: "Move-in/out and regular cleaning services",
-    image: floorMopping.url,
-    imageAlt: "Stock photo of a Black cleaner mopping a residential floor",
+    image: officeCleaning.url,
+    imageAlt: "Cleaning professionals vacuuming and wiping an interior workspace",
   },
   {
     icon: School,
     company: "International Schools",
     type: "Educational Institution",
     description: "Campus-wide cleaning and sanitization",
-    image: surfaceCleaning.url,
-    imageAlt: "Stock photo of a Black cleaner wiping a table with protective gloves",
+    image: officeTeam.url,
+    imageAlt: "Cleaning team wiping desks and cleaning an office floor",
   },
   {
     icon: Hospital,
     company: "Private Hospitals",
     type: "Healthcare Facility",
     description: "Medical-grade cleaning and disinfection",
-    image: windowCleaning.url,
-    imageAlt: "Stock photo of a Black cleaner spraying and cleaning a window",
+    image: commercialCleaning.url,
+    imageAlt: "Cleaning professional operating a commercial floor machine",
   },
   {
     icon: Factory,
     company: "Industrial Warehouses",
     type: "Industrial Facility",
     description: "Post-construction and maintenance cleaning",
-    image: wallDeepCleaning.url,
-    imageAlt: "Stock photo of a Black cleaner scrubbing an interior wall",
+    image: industrialCleaning.url,
+    imageAlt: "Cleaning professionals using industrial floor equipment",
   },
 ];
 
@@ -99,7 +99,6 @@ export const Portfolio = () => {
                   alt={project.imageAlt}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent" />
                 
                 {/* Icon */}
                 <motion.div
@@ -111,7 +110,7 @@ export const Portfolio = () => {
               </div>
 
               {/* Content */}
-              <div className="p-6 -mt-8 relative z-10">
+              <div className="p-6 relative z-10">
                 <span className="inline-block px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-medium mb-3">
                   {project.type}
                 </span>
