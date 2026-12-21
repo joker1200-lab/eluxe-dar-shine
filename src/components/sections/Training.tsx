@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import cleanerWithSupplies from "@/assets/cleaner-with-supplies.jpg.asset.json";
-import glassCleaning from "@/assets/glass-cleaning.jpg.asset.json";
+import cleaningTeam from "@/assets/cleaning-team-at-work.jpg.asset.json";
 
 const WHATSAPP_LINK = "https://wa.me/255746705500";
 
@@ -124,8 +124,8 @@ export const Training = () => {
           >
             <div className="relative h-64 overflow-hidden">
               <img
-                src={glassCleaning.url}
-                alt="Black woman demonstrating glass-cleaning technique in protective gloves"
+                src={cleaningTeam.url}
+                alt="Black cleaning team practicing floor and wall cleaning with professional equipment"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
